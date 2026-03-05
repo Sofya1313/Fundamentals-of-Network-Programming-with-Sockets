@@ -1,0 +1,14 @@
+=== pickle/server.py ===
+pickle server is listening on 9090
+new pickle client ('127.0.0.1', XXXX)
+received pickled object: {'name': 'alice', 'n': 42}
+
+=== pickle/client.py ===
+echo {'name': 'alice', 'n': 42}
+
+=== udp/server.py ===
+UDP server is listening on 9091
+UDP received from ('127.0.0.1', XXXX): hello udp
+
+=== udp/client.py ===
+echo hello udp

@@ -1,0 +1,31 @@
+=== Server terminal (start 1) ===
+Bank server on port 9092
+client ('127.0.0.1', 38086)
+
+=== Client terminal (start 1) ===
+Action (balance / deposit / withdraw): balance
+Balance: 0
+
+=== Server terinal (start 2) ===
+Bank server on port 9092
+client ('127.0.0.1', 35190)
+
+=== Client terminal (start 2) ===
+Action (balance / deposit / withdraw): deposit
+Amount: 500
+Balance: 500
+
+=== Server terminal (start 3) ===
+Traceback (most recent call last):
+  File "/home/sonya/socket/lab05_bank_json/server.py", line 29, in <module>
+    sock.bind(('', PORT))
+OSError: [Errno 98] Address already in use
+
+=== Client terminal (start 3) ===
+Action (balance / deposit / withdraw): withdraw
+Amount: 200
+Error: insufficient funds
+
+=== Server terminal (start 4) ===
+Bank server on port 9092
+client ('127.0.0.1', 56984)
